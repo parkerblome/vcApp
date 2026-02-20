@@ -1,0 +1,39 @@
+# Large Data Files (too big for GitHub)
+*.json
+!trainer/requirements.txt
+
+# Android App (Exclude from trainer-only repo)
+VietnamesePokerApp/
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# ML models and intermediate files (usually too large or redundant for Git)
+*.pth
+*.onnx
+*.onnx.data
+*.tflite
+saved_model/
+trainer/saved_model/
+
+# Android
+.gradle/
+build/
+local.properties
+.cxx/
+*.apk
+*.aar
+
+# System
+.DS_Store
+Thumbs.db
